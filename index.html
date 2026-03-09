@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Структура сайта</title>
+  <style>
+    body {
+      margin: 60px 20px;
+      background: #fefcf7;
+      color: #3d2e1f;
+      font-family: Consolas, 'Courier New', monospace;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .mindmap {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 50px 55px;
+      border-radius: 16px;
+      box-shadow: 0 12px 48px rgba(210, 105, 30, 0.07);
+      border: 1px solid #f5e9d8;
+    }
+
+    pre {
+      margin: 0;
+      white-space: pre;
+      tab-size: 2;
+    }
+
+    /* Новая цветовая схема */
+    .root {
+      color: #4a3320;
+      font-weight: bold;
+      font-size: 1.4em;
+    }
+
+    .main-section {
+      color: #d2691e;           /* chocolate / терракот */
+      font-weight: bold;
+    }
+
+    .category {
+      color: #e07a5f;           /* кораллово-оранжевый */
+      font-weight: 600;
+    }
+
+    .sub-item {
+      color: #5c4033;
+    }
+
+    .comment {
+      color: #8a8a8a;
+      font-style: italic;
+    }
+
+    .line {
+      color: #e0c9a6;
+    }
+  </style>
+</head>
+<body>
+
+<div class="mindmap">
+<pre>
+<span class="root">Главная</span>
+│
+├─ <span class="main-section">Каталог</span>
+│ │
+│ ├─ <span class="category">Духи на разлив</span> <span class="comment">← главная кластер-страница по высокочастотному запросу</span>
+│ │ ├─ <span class="sub-item">Мужские духи на разлив</span>
+│ │ ├─ <span class="sub-item">Женские духи на разлив</span>
+│ │ ├─ <span class="sub-item">Унисекс духи на разлив</span>
+│ │ └─ <span class="sub-item">Недорогие духи на разлив</span> <span class="comment">← пересечение с акциями</span>
+│ │
+│ ├─ <span class="category">Парфюм на распив</span> <span class="comment">← вторая ключевая категория</span>
+│ │ ├─ <span class="sub-item">Мужской парфюм на распив</span>
+│ │ ├─ <span class="sub-item">Женский парфюм на распив</span>
+│ │ └─ <span class="sub-item">Унисекс парфюм на распив</span>
+│ │
+│ ├─ <span class="category">Духи на отлив</span> <span class="comment">← третья ключевая категория (часто синоним распива)</span>
+│ │ ├─ <span class="sub-item">Мужские духи на отлив</span>
+│ │ ├─ <span class="sub-item">Женские духи на отлив</span>
+│ │ └─ <span class="sub-item">Унисекс духи на отлив</span>
+│ │
+│ ├─ <span class="category">Объёмы (все способы фасовки)</span>
+│ │ ├─ <span class="sub-item">Духи 5 мл</span>
+│ │ ├─ <span class="sub-item">Духи 10 мл</span>
+│ │ ├─ <span class="sub-item">Духи 20 мл</span>
+│ │ ├─ <span class="sub-item">Духи 30 мл</span>
+│ │ └─ <span class="sub-item">Духи 50 мл</span>
+│ │
+│ ├─ <span class="category">Бренды</span>
+│ │ ├─ <span class="sub-item">Reni</span>
+│ │ ├─ <span class="sub-item">Refan</span>
+│ │ ├─ <span class="sub-item">D&P</span>
+│ │ ├─ <span class="sub-item">Shaik</span>
+│ │ ├─ <span class="sub-item">Al Rehab</span>
+│ │ └─ <span class="sub-item">Другие бренды</span>
+│ │
+│ └─ <span class="category">Типы ароматов</span>
+│   ├─ <span class="sub-item">Арабские духи на разлив</span>
+│   ├─ <span class="sub-item">Французские духи на разлив</span>
+│   ├─ <span class="sub-item">Масляные духи</span>
+│   ├─ <span class="sub-item">Стойкие духи</span>
+│   └─ <span class="sub-item">Легкие дневные ароматы</span>
+│
+├─ <span class="main-section">Акции и спецпредложения</span>
+│ ├─ <span class="sub-item">Недорогие духи на разлив</span>
+│ ├─ <span class="sub-item">Скидки на распив и отлив</span>
+│ └─ <span class="sub-item">Популярные ароматы (хиты продаж)</span>
+│
+├─ <span class="main-section">Города (доставка / самовывоз / пункты выдачи)</span>
+│ ├─ <span class="sub-item">Духи на разлив Киев</span>
+│ ├─ <span class="sub-item">Духи на разлив Одесса</span>
+│ ├─ <span class="sub-item">Духи на разлив Харьков</span>
+│ ├─ <span class="sub-item">Духи на разлив Днепр</span>
+│ ├─ <span class="sub-item">Духи на разлив Львов</span>
+│ └─ <span class="sub-item">Духи на разлив Запорожье</span>
+│
+├─ <span class="main-section">Отзывы</span>
+│ ├─ <span class="sub-item">Отзывы о духах на разлив</span>
+│ ├─ <span class="sub-item">Отзывы о распиве / отливе</span>
+│ └─ <span class="sub-item">Отзывы покупателей (все)</span>
+│
+├─ <span class="main-section">Блог / Полезно знать</span>
+│ ├─ <span class="sub-item">Что такое духи на распив</span>
+│ ├─ <span class="sub-item">Что значит духи на отлив</span>
+│ ├─ <span class="sub-item">Чем отличаются распив и разлив</span>
+│ ├─ <span class="sub-item">Как выбрать духи на разлив</span>
+│ ├─ <span class="sub-item">Как разливают парфюм (технология)</span>
+│ └─ <span class="sub-item">Бизнес на распиве духов (для интересующихся)</span>
+│
+└─ <span class="main-section">Информация</span>
+    ├─ <span class="sub-item">Доставка</span>
+    ├─ <span class="sub-item">Оплата</span>
+    ├─ <span class="sub-item">Гарантия оригинальности</span>
+    └─ <span class="sub-item">Контакты</span>
+</pre>
+</div>
+
+</body>
+</html>
